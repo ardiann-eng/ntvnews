@@ -1,0 +1,39 @@
+<svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE4B5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFF8DC;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="person1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#DEB887;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#CD853F;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="200" fill="url(#bg1)"/>
+  
+  <!-- Meditation person -->
+  <circle cx="150" cy="90" r="25" fill="url(#person1)"/>
+  <rect x="140" y="115" width="20" height="40" rx="10" fill="url(#person1)"/>
+  <circle cx="135" cy="125" r="8" fill="url(#person1)"/>
+  <circle cx="165" cy="125" r="8" fill="url(#person1)"/>
+  
+  <!-- Lotus position legs -->
+  <ellipse cx="130" cy="145" rx="15" ry="8" fill="url(#person1)"/>
+  <ellipse cx="170" cy="145" rx="15" ry="8" fill="url(#person1)"/>
+  
+  <!-- Peaceful expression -->
+  <circle cx="145" cy="85" r="2" fill="#8B4513"/>
+  <circle cx="155" cy="85" r="2" fill="#8B4513"/>
+  <path d="M 145 95 Q 150 100 155 95" stroke="#8B4513" stroke-width="2" fill="none"/>
+  
+  <!-- Meditation symbols -->
+  <circle cx="100" cy="60" r="3" fill="#FFD700" opacity="0.7"/>
+  <circle cx="200" cy="70" r="3" fill="#FFD700" opacity="0.7"/>
+  <circle cx="80" cy="120" r="2" fill="#FFA500" opacity="0.6"/>
+  <circle cx="220" cy="110" r="2" fill="#FFA500" opacity="0.6"/>
+  
+  <!-- Text -->
+  <text x="150" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#8B4513" font-weight="bold">Meditation Techniques</text>
+</svg>
